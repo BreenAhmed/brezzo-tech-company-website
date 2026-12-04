@@ -20,3 +20,6 @@ cookies.txt
 Thumbs.db
 .vscode/
 .idea/
+
+# Local configuration
+config/config.php
